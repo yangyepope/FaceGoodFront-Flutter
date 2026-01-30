@@ -1,0 +1,38 @@
+name: facegood
+description: A next-gen social aesthetic analysis app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 用于状态管理
+  provider: ^6.0.0
+  # 用于瀑布流布局 (Home Screen)
+  flutter_staggered_grid_view: ^0.7.0
+  # 用于缓存网络图片
+  cached_network_image: ^3.3.0
+  # 图标库 (对应 Lucide)
+  lucide_icons: ^0.257.0
+  # Google Gemini AI SDK
+  google_generative_ai: ^0.2.0
+  # 图片选择和拍照
+  image_picker: ^1.0.7
+  # 各种动画效果
+  animate_do: ^3.2.0
+  # 玻璃拟态效果辅助
+  glassmorphism: ^3.0.0
+  flutter_svg: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
